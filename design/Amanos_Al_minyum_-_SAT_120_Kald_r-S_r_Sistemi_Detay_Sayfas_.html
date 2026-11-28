@@ -1,0 +1,743 @@
+<!DOCTYPE html><html class="light" lang="tr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="web_standard" name="shell-type">
+<title>SAT 120 Kaldır-Sür Sistemi | Amanos Alüminyum</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+    @layer base {
+      html, body { margin:0; padding:0; }
+      body { overscroll-behavior: none; }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar { display: none; }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container-low": "#f8fafc",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#f1f5f9",
+            "surface-container-high": "#e2e8f0",
+            "surface": "#f8fafc",
+            "primary": "#0f172a",
+            "secondary": "#64748b",
+            "on-surface": "#0f172a",
+            "outline": "#cbd5e1",
+            "outline-variant": "#e2e8f0",
+          },
+          fontFamily: {
+            sans: ["Rubik", "sans-serif"],
+            body: ["Rubik", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white font-sans text-slate-800 antialiased selection:bg-slate-900 selection:text-white">
+<!-- Header: Architectural Transparent / Dark Overlay Header Matching SCREEN_30 & SCREEN_12 -->
+<header class="absolute top-0 left-0 w-full z-50 bg-transparent transition-all">
+<div class="h-20 w-full max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-3" href="/">
+<img alt="Amanos Aluminium Systems" class="h-8 md:h-9 w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida/ALJJyrDqWZUF2Cd4P9IvUNYDpdT5LiHjVI-4y5iIE4U6Xwny_tEQM49ktW9kMl7DrQhaqTzeX8q2uXHiNSjS1h35bTIT22YiEatSH-CSQjznLvVXvwh7c7H6v7NZeBGI5xs7Bl0Z-LQc2i51_7YwV-p-a-paAjl0n-Vuh72Hgg124NYbARlICIjvw1MkSmIjM3EGyZSyA6ASy2lIK6XaIfSQhg8VzjmSmLLOWQRCi8Kf7b5YOg">
+</a>
+</div>
+<nav class="hidden lg:flex items-center gap-8 flex-row whitespace-nowrap">
+<!-- Sistemler Mega Menu trigger -->
+<div class="relative group">
+<a class="inline-flex items-center gap-1.5 text-sm text-white font-medium border-b-2 border-white pb-1 transition-colors" data-path="sistemler" href="#">
+            Sistemler 
+            <svg class="w-4 h-4 transition-transform duration-200 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</a>
+<!-- Unified Interactive Mega Menu Container -->
+<div class="absolute -left-12 top-full pt-3 w-[840px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+<div class="bg-[#121414]/95 backdrop-blur-xl border border-white/10 shadow-2xl rounded-xl p-6 text-white">
+<div class="grid grid-cols-12 gap-6">
+<!-- Left Column -->
+<div class="col-span-5 border-r border-slate-200/20 pr-4 flex flex-col justify-between">
+<div class="space-y-3">
+<div class="text-[11px] uppercase tracking-widest text-slate-400 font-semibold px-2 mb-2">ÇÖZÜM GRUPLARI</div>
+<button class="w-full text-left p-3.5 rounded-lg border border-white/10 bg-white/5 transition-all duration-200 flex items-center justify-between group/tab cursor-pointer text-white" id="tab-mimari">
+<div class="min-w-0 flex-1 pr-2">
+<span class="text-sm font-semibold tracking-wide block text-white group-hover/tab:text-slate-200 transition-colors">MİMARİ SİSTEMLER</span>
+<span class="text-[11px] text-slate-400 block mt-1 leading-snug">Yüksek performanslı alüminyum profil sistemleri</span>
+</div>
+<svg class="w-4 h-4 text-white ml-1 flex-shrink-0 transition-transform group-hover/tab:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<button class="w-full text-left p-3.5 rounded-lg border border-transparent hover:border-white/10 hover:bg-white/5 transition-all duration-200 flex items-center justify-between group/tab cursor-pointer text-slate-400 hover:text-white" id="tab-outdoor">
+<div class="min-w-0 flex-1 pr-2">
+<span class="text-sm font-medium tracking-wide block transition-colors">OUTDOOR SİSTEMLER</span>
+<span class="text-[11px] text-slate-400/80 block mt-1 leading-snug">Dış mekan, pergola ve bioklimatik yaşam alanları</span>
+</div>
+<svg class="w-4 h-4 text-slate-400/60 ml-1 flex-shrink-0 transition-transform group-hover/tab:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+</div>
+<div class="pt-4 border-t border-slate-200/20 mt-4">
+<a class="flex items-center gap-2 px-3 py-2.5 rounded-lg bg-slate-900/80 hover:bg-slate-800 border border-white/5 text-xs text-slate-200 hover:text-white transition-all" href="#dokumanlar">
+<svg class="w-4 h-4 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span class="font-medium">Katalog İndir (PDF)</span>
+</a>
+</div>
+</div>
+<!-- Right Column: Sub-systems -->
+<div class="col-span-7 flex flex-col justify-between pl-2">
+<div class="flex flex-col h-full" id="panel-mimari">
+<div class="flex items-center justify-between pb-3 mb-2 border-b border-slate-200/20">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+<span class="text-xs uppercase tracking-widest text-slate-300 font-semibold">MİMARİ ÇÖZÜMLER</span>
+</div>
+<span class="text-xs text-slate-400">8 Ürün Serisi</span>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<a class="group/card p-2 rounded-lg bg-white/5 border border-white/10 flex flex-col justify-center" href="#">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-white">Artos Serisi</span>
+<span class="text-[10px] uppercase text-emerald-400 font-medium">Sürme</span>
+</div>
+<p class="text-[11px] text-slate-400 mt-0.5 line-clamp-1">Minimalist sürme &amp; kaldır-sür sistemleri</p>
+</a>
+<a class="group/card p-2 rounded-lg hover:bg-white/5 border border-transparent hover:border-white/10 transition-all flex flex-col justify-center" href="#">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-white">Ural Serisi</span>
+<span class="text-[10px] uppercase text-slate-300 font-medium">Çatı</span>
+</div>
+<p class="text-[11px] text-slate-400 mt-0.5 line-clamp-1">Yüksek yalıtımlı cam çatı &amp; kış bahçesi</p>
+</a>
+<a class="group/card p-2 rounded-lg hover:bg-white/5 border border-transparent hover:border-white/10 transition-all flex flex-col justify-center" href="#">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-white">Bromo Serisi</span>
+<span class="text-[10px] uppercase text-slate-300 font-medium">Cephe</span>
+</div>
+<p class="text-[11px] text-slate-400 mt-0.5 line-clamp-1">Strüktürel silikon &amp; kapaklı cephe</p>
+</a>
+<a class="group/card p-2 rounded-lg hover:bg-white/5 border border-transparent hover:border-white/10 transition-all flex flex-col justify-center" href="#">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-white">Hekla Serisi</span>
+<span class="text-[10px] uppercase text-slate-300 font-medium">Kapı &amp; Pencere</span>
+</div>
+<p class="text-[11px] text-slate-400 mt-0.5 line-clamp-1">Üstün ısı &amp; ses yalıtımlı doğrama</p>
+</a>
+<a class="group/card p-2 rounded-lg hover:bg-white/5 border border-transparent hover:border-white/10 transition-all flex flex-col justify-center" href="#">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-white">Nepal Serisi</span>
+<span class="text-[10px] uppercase text-slate-300 font-medium">Katlanır</span>
+</div>
+<p class="text-[11px] text-slate-400 mt-0.5 line-clamp-1">Akordeon katlanır kapı pencere sistemleri</p>
+</a>
+<a class="group/card p-2 rounded-lg hover:bg-white/5 border border-transparent hover:border-white/10 transition-all flex flex-col justify-center" href="#">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-white">Logan Serisi</span>
+<span class="text-[10px] uppercase text-slate-300 font-medium">Düşey Sürme</span>
+</div>
+<p class="text-[11px] text-slate-400 mt-0.5 line-clamp-1">Motorlu giyotin &amp; düşey sürme</p>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<a class="text-sm text-slate-300 hover:text-white transition-colors" data-path="cozumler" href="#">Çözümler</a>
+<a class="text-sm text-slate-300 hover:text-white transition-colors" data-path="referanslar" href="#">Referanslar</a>
+<a class="text-sm text-slate-300 hover:text-white transition-colors" data-path="kurumsal" href="#">Kurumsal</a>
+<a class="text-sm text-slate-300 hover:text-white transition-colors" data-path="iletisim" href="#">İletişim</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="inline-flex items-center justify-center px-5 py-2 bg-transparent text-white border border-white/60 hover:bg-white hover:text-slate-900 rounded-md text-xs uppercase tracking-wider font-medium transition-all" href="#teklif">
+          Teklif Al
+        </a>
+</div>
+</div>
+</header>
+<main class="w-full bg-white">
+<!-- HERO BANNER: Compact, Architectural & Spacious (~320px) matching SCREEN_12 & SCREEN_30 -->
+<section class="relative w-full min-h-[340px] pt-24 pb-12 overflow-hidden bg-slate-950 text-white flex flex-col justify-end">
+<!-- Background subtle imagery and deep architectural gradient overlay -->
+<div class="absolute inset-0 bg-cover bg-center opacity-30 mix-blend-luminosity scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida/ALJJyrALJUy_HAwJbhH-hYqR-pVWaf4VoakyFTUYcY3b78yAM_0Gzdj07Rq0ssRsMOkxcahEDnv_JIof7loXfmPZ43trHmRB-UsHu0PSPbtLyldsnXVyaepZeE-sbrxawkaye4W3zheBrmxYlhj6WU4tD36UystJEHFkjVwaJwS92DdAKMEnkGNHQiFICul86WdxlMddqkt3qufNZqcLA3Q9_DJ2NB9eI0ghc0hNexZ4ivBGbw');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/80 to-slate-900/90"></div>
+<div class="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-3">
+<!-- Subtle Breadcrumb -->
+<nav class="flex items-center gap-2 text-xs text-slate-400">
+<a class="hover:text-white transition-colors" href="#">Anasayfa</a>
+<span class="text-slate-600">/</span>
+<a class="hover:text-white transition-colors" href="#">Mimari Sistemler</a>
+<span class="text-slate-600">/</span>
+<a class="hover:text-white transition-colors" href="#">Artos Serisi</a>
+<span class="text-slate-600">/</span>
+<span class="text-slate-200 font-medium">SAT 120 Kaldır-Sür</span>
+</nav>
+<!-- Category Tag & System Title -->
+<div class="flex flex-col gap-2 pt-1">
+<div class="inline-flex items-center gap-2 w-fit">
+<span class="text-[11px] uppercase tracking-widest font-medium text-slate-400">
+              AĞIR HİZMET TİPİ KALDIR-SÜR SİSTEMİ | HEBE-SCHIEBE
+            </span>
+<span class="text-slate-600">•</span>
+<span class="text-[11px] uppercase tracking-widest font-medium text-slate-400">
+              ARTOS MİMARİ SERİSİ
+            </span>
+</div>
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+<div>
+<h1 class="text-3xl sm:text-4xl lg:text-[42px] font-normal tracking-tight text-white leading-tight">
+                SAT 120 Kaldır-Sür Sistemi
+              </h1>
+<p class="text-sm md:text-base text-slate-300 max-w-3xl mt-2 leading-relaxed font-light">
+                400 kg'a varan kanat ağırlıklarında parmak ucuyla akıcı hareket sağlayan, üstün hava-su sızdırmazlığı ve yüksek statik dayanımı bir arada sunan amiral gemisi mimari sürme çözümü.
+              </p>
+</div>
+<!-- Quick CTAs in Hero -->
+<div class="flex flex-wrap items-center gap-3 shrink-0">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-white text-slate-900 hover:bg-slate-100 text-xs uppercase tracking-wider font-semibold transition-all shadow-md" href="#dokumanlar">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Teknik Katalog (PDF)</span>
+</a>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-transparent hover:bg-white/10 text-white border border-white/30 text-xs uppercase tracking-wider font-medium transition-all" href="#teklif">
+<span class="material-symbols-outlined text-[18px]">request_quote</span>
+<span>Fiyat &amp; Statik Teklifi Al</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- KEY PERFORMANCE STATS BAR (Spacious & Minimal Horizontal Bar) -->
+<section class="w-full bg-white border-b border-slate-200">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 py-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 divide-y sm:divide-y-0 sm:divide-x divide-slate-100">
+<!-- Stat 1 -->
+<div class="flex flex-col pt-4 sm:pt-0 sm:px-4 first:pl-0">
+<span class="text-xs uppercase tracking-widest text-slate-500 font-medium">Kanat Taşıma Kapasitesi</span>
+<div class="text-3xl lg:text-4xl font-normal text-slate-900 mt-1">400 <span class="text-lg font-light text-slate-500">kg</span></div>
+<span class="text-xs text-slate-400 mt-1">Gizli motor entegrasyonu ile 600 kg</span>
+</div>
+<!-- Stat 2 -->
+<div class="flex flex-col pt-4 sm:pt-0 sm:px-4">
+<span class="text-xs uppercase tracking-widest text-slate-500 font-medium">Isı Yalıtım Performansı</span>
+<div class="text-3xl lg:text-4xl font-normal text-slate-900 mt-1">Ud ≤ 1.3 <span class="text-base font-light text-slate-500">W/m²K</span></div>
+<span class="text-xs text-slate-400 mt-1">24 mm Poliamid termal bariyerli</span>
+</div>
+<!-- Stat 3 -->
+<div class="flex flex-col pt-4 sm:pt-0 sm:px-4">
+<span class="text-xs uppercase tracking-widest text-slate-500 font-medium">Hava Geçirgenliği</span>
+<div class="text-3xl lg:text-4xl font-normal text-slate-900 mt-1">Sınıf 4</div>
+<span class="text-xs text-slate-400 mt-1">EN 12207 laboratuvar onaylı</span>
+</div>
+<!-- Stat 4 -->
+<div class="flex flex-col pt-4 sm:pt-0 sm:px-4">
+<span class="text-xs uppercase tracking-widest text-slate-500 font-medium">Su Sızdırmazlığı</span>
+<div class="text-3xl lg:text-4xl font-normal text-slate-900 mt-1">Sınıf 9A</div>
+<span class="text-xs text-slate-400 mt-1">EN 12208 yüksek basınç direnci (600 Pa)</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 1: Mimari Tasarım & Mekanik Kesit (Airy, Uncluttered Side-by-Side) -->
+<section class="w-full py-20 px-6 lg:px-8 bg-slate-50/60 border-b border-slate-200">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<!-- Left: Clean, Large 3D Profile Showcase without sticker clutter -->
+<div class="lg:col-span-6 flex flex-col">
+<div class="relative w-full aspect-square rounded-2xl bg-white border border-slate-200/80 p-8 shadow-sm flex items-center justify-center overflow-hidden">
+<img alt="SAT 120 Kaldır-Sür Sistemi 3D Profil Kesiti" class="w-full h-full object-contain hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrC5-Lpko9WBRPh0WNSIGCgJTGUrH02GdhnkKbgGVc6KcmLHfnx4J7rsJLd8KXjvmbsNgPIcLm9yTjRM3Mswj7DwhD0jg_4-6RvCmvfxX1C4AIXTw3LXompSxR_0XWPfa56KLmf0asyxR8r7gJ8ubZyFLpVbz2WaP5GL1cvWg0J_T6vWmr-feYgDxLmX8FnvBzzQ2PeieYwPWun2dxnYlCPrNYACffun-EPgUIgv07LJsA">
+</div>
+<div class="flex items-center justify-between text-xs text-slate-500 mt-3 px-2">
+<span>Hassas Mühendislik &amp; Ağır Hizmet Tipi Bogie Arabaları</span>
+<span class="font-mono text-slate-400">1:1 Strüktürel Ölçek</span>
+</div>
+</div>
+<!-- Right: Clear Architectural Narrative & 3-Step Motion Principle -->
+<div class="lg:col-span-6 flex flex-col gap-8">
+<div>
+<div class="inline-flex items-center gap-2 mb-2">
+<span class="w-2 h-2 rounded-full bg-slate-900"></span>
+<span class="text-xs uppercase tracking-widest text-slate-600 font-semibold">DETAY MÜHENDİSLİĞİ</span>
+</div>
+<h2 class="text-2xl sm:text-3xl font-normal text-slate-900 tracking-tight">
+                Mekanik Hassasiyet ve Hermetik Yalıtım
+              </h2>
+<p class="text-slate-600 text-sm md:text-base mt-4 leading-relaxed">
+                Geleneksel sürme sistemlerinde conta sürtünmesi büyük cam yüzeylerin hareketini zorlaştırır. SAT 120 kaldır-sür (Hebe-Schiebe) mekanizması, kanat ağırlığını mekanik bir avantaja dönüştürerek ağır cam bloklarının dahi parmak ucuyla zahmetsizce kaymasını sağlar.
+              </p>
+</div>
+<!-- 3 Clean Minimal Steps -->
+<div class="space-y-4">
+<div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm flex items-start gap-4">
+<span class="w-7 h-7 rounded-full bg-slate-900 text-white flex items-center justify-center text-xs font-semibold shrink-0 mt-0.5">01</span>
+<div>
+<h4 class="text-sm font-semibold text-slate-900">180° Kol Hareketi</h4>
+<p class="text-xs text-slate-600 mt-1 leading-relaxed">Ergonomik kol çevrildiğinde krampon dişli mekanizma kanadı ray üzerinden 7 mm yukarı kaldırır.</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm flex items-start gap-4">
+<span class="w-7 h-7 rounded-full bg-slate-900 text-white flex items-center justify-center text-xs font-semibold shrink-0 mt-0.5">02</span>
+<div>
+<h4 class="text-sm font-semibold text-slate-900">Sürtünmesiz Akış</h4>
+<p class="text-xs text-slate-600 mt-1 leading-relaxed">EPDM fitiller yüzeyden temassız konuma geçer. 400 kg yük paslanmaz bilyeli çelik raylar üzerinde sessizce süzülür.</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm flex items-start gap-4">
+<span class="w-7 h-7 rounded-full bg-slate-900 text-white flex items-center justify-center text-xs font-semibold shrink-0 mt-0.5">03</span>
+<div>
+<h4 class="text-sm font-semibold text-slate-900">Hermetik Kilitleme</h4>
+<p class="text-xs text-slate-600 mt-1 leading-relaxed">Kanat kapatıldığında kendi ağırlığıyla tabana oturur, tüm çevre fitilleri preslenerek tam sızdırmazlık kilitlenir.</p>
+</div>
+</div>
+</div>
+<!-- Key Feature bullet pills -->
+<div class="flex flex-wrap items-center gap-3 pt-2 text-xs text-slate-600">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-white border border-slate-200">
+<span class="material-symbols-outlined text-[16px] text-slate-900">check</span>
+                24 mm Poliamid Termal Bariyer
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-white border border-slate-200">
+<span class="material-symbols-outlined text-[16px] text-slate-900">check</span>
+                Sıfır Eşik (Zero-Threshold)
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-white border border-slate-200">
+<span class="material-symbols-outlined text-[16px] text-slate-900">check</span>
+                Anti-Lift Hırsızlık Kilidi
+              </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: Sistem Performans Matrisi (Spacious, Elegant Two-Column Table) -->
+<section class="w-full py-20 px-6 lg:px-8 bg-white border-b border-slate-200">
+<div class="max-w-7xl mx-auto flex flex-col gap-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<div class="inline-flex items-center gap-2 mb-2">
+<span class="w-2 h-2 rounded-full bg-slate-900"></span>
+<span class="text-xs uppercase tracking-widest text-slate-600 font-semibold">TEKNİK PARAMETRELER</span>
+</div>
+<h2 class="text-2xl sm:text-3xl font-normal text-slate-900 tracking-tight">Sistem Performans Matrisi</h2>
+</div>
+<span class="text-xs text-slate-500 font-medium">Standart: TS EN 14351-1 • ift Rosenheim Onaylı</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Col 1: Boyut & Mekanik -->
+<div class="space-y-4">
+<h3 class="text-base font-semibold text-slate-900 pb-2 border-b border-slate-200 flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-slate-700">straighten</span>
+              Boyutsal ve Mekanik Özellikler
+            </h3>
+<div class="divide-y divide-slate-100 text-sm">
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Kasa Profil Derinliği (2 Raylı)</span>
+<span class="font-medium text-slate-900">120 mm</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Kasa Profil Derinliği (3 Raylı)</span>
+<span class="font-medium text-slate-900">184 mm</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Kanat Profil Genişliği</span>
+<span class="font-medium text-slate-900">50 mm / 56 mm opsiyonel</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Orta Kenet Genişliği (Slim Interlock)</span>
+<span class="font-medium text-slate-900">42 mm</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Maksimum Kanat Boyutu</span>
+<span class="font-medium text-slate-900">3000 mm x 3300 mm</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Maksimum Kanat Ağırlığı</span>
+<span class="font-medium text-slate-900">400 kg (Manuel) / 600 kg (Motorlu)</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Uygulanabilir Cam Kalınlığı</span>
+<span class="font-medium text-slate-900">24 mm – 42 mm</span>
+</div>
+</div>
+</div>
+<!-- Col 2: Yalıtım & Dayanım -->
+<div class="space-y-4">
+<h3 class="text-base font-semibold text-slate-900 pb-2 border-b border-slate-200 flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-slate-700">verified</span>
+              Yalıtım ve Test Değerleri
+            </h3>
+<div class="divide-y divide-slate-100 text-sm">
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Profil Isı Yalıtım Değeri (Uf)</span>
+<span class="font-medium text-slate-900">1.8 – 2.4 W/m²K</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Toplam Sistem Yalıtımı (Uw)</span>
+<span class="font-medium text-slate-900">≤ 1.3 W/m²K (Ug=0.6 ile)</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Hava Geçirgenliği</span>
+<span class="font-medium text-slate-900">Class 4 (EN 12207)</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Su Sızdırmazlığı</span>
+<span class="font-medium text-slate-900">Class 9A (EN 12208)</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Rüzgar Yükü Dayanımı</span>
+<span class="font-medium text-slate-900">Class C3 / B4 (EN 12210)</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Hırsızlık Direnci</span>
+<span class="font-medium text-slate-900">RC2 / RC3 (DIN EN 1627)</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="text-slate-600">Ses Yalıtım Kapasitesi (Rw)</span>
+<span class="font-medium text-slate-900">Rw = 42 dB (Akustik Cam ile)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: Açılım Tipleri (Architectural Line Diagrams with generous whitespace) -->
+<section class="w-full py-20 px-6 lg:px-8 bg-slate-50/60 border-b border-slate-200">
+<div class="max-w-7xl mx-auto flex flex-col gap-10">
+<div>
+<div class="inline-flex items-center gap-2 mb-2">
+<span class="w-2 h-2 rounded-full bg-slate-900"></span>
+<span class="text-xs uppercase tracking-widest text-slate-600 font-semibold">MİMARİ ESNEKLİK</span>
+</div>
+<h2 class="text-2xl sm:text-3xl font-normal text-slate-900 tracking-tight">SAT 120 Açılım Tipolojileri</h2>
+<p class="text-slate-600 text-sm mt-2">Geniş teras ve cephe açıklıklarına uygun tek ray, çift ray, 3 raylı veya köşe birleşimli varyasyonlar.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Typology 1 -->
+<div class="p-6 rounded-xl bg-white border border-slate-200/80 shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-full h-28 rounded-lg bg-slate-50 border border-slate-100 flex items-center justify-center p-3 mb-4">
+<svg class="w-full h-16 text-slate-800" fill="none" stroke="currentColor" viewBox="0 0 200 80">
+<rect fill="none" height="60" rx="2" stroke-width="1.5" width="180" x="10" y="10"></rect>
+<rect fill="none" height="52" stroke-width="1.5" width="84" x="14" y="14"></rect>
+<line opacity="0.3" stroke="currentColor" stroke-dasharray="2 2" stroke-width="0.75" x1="14" x2="98" y1="14" y2="66"></line>
+<line opacity="0.3" stroke="currentColor" stroke-dasharray="2 2" stroke-width="0.75" x1="14" x2="98" y1="66" y2="14"></line>
+<rect fill="none" height="52" stroke-width="2" width="84" x="102" y="14"></rect>
+<line stroke-width="1.5" x1="165" x2="125" y1="40" y2="40"></line>
+<polyline points="135,35 125,40 135,45" stroke-width="1.5"></polyline>
+</svg>
+</div>
+<h4 class="text-sm font-semibold text-slate-900">Tip A (1 Sabit + 1 Hareketli)</h4>
+<p class="text-xs text-slate-500 mt-1">2 kanatlı tek yöne açılır standart konfigürasyon.</p>
+</div>
+<span class="text-[11px] text-slate-400 mt-4 pt-3 border-t border-slate-100 block">2 Raylı Kasa (120 mm)</span>
+</div>
+<!-- Typology 2 -->
+<div class="p-6 rounded-xl bg-white border border-slate-200/80 shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-full h-28 rounded-lg bg-slate-50 border border-slate-100 flex items-center justify-center p-3 mb-4">
+<svg class="w-full h-16 text-slate-800" fill="none" stroke="currentColor" viewBox="0 0 200 80">
+<rect fill="none" height="60" rx="2" stroke-width="1.5" width="180" x="10" y="10"></rect>
+<rect fill="none" height="52" stroke-width="1.5" width="84" x="14" y="14"></rect>
+<line stroke-width="1.5" x1="35" x2="75" y1="40" y2="40"></line>
+<polyline points="65,35 75,40 65,45" stroke-width="1.5"></polyline>
+<rect fill="none" height="52" stroke-width="1.5" width="84" x="102" y="14"></rect>
+<line stroke-width="1.5" x1="165" x2="125" y1="40" y2="40"></line>
+<polyline points="135,35 125,40 135,45" stroke-width="1.5"></polyline>
+</svg>
+</div>
+<h4 class="text-sm font-semibold text-slate-900">Tip D (2 Hareketli Kanat)</h4>
+<p class="text-xs text-slate-500 mt-1">Her iki kanadın da bağımsız kayabildiği çift hareketli sistem.</p>
+</div>
+<span class="text-[11px] text-slate-400 mt-4 pt-3 border-t border-slate-100 block">2 Raylı Kasa (120 mm)</span>
+</div>
+<!-- Typology 3 -->
+<div class="p-6 rounded-xl bg-white border border-slate-200/80 shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-full h-28 rounded-lg bg-slate-50 border border-slate-100 flex items-center justify-center p-3 mb-4">
+<svg class="w-full h-16 text-slate-800" fill="none" stroke="currentColor" viewBox="0 0 200 80">
+<rect fill="none" height="60" rx="2" stroke-width="1.5" width="180" x="10" y="10"></rect>
+<rect fill="none" height="52" stroke-width="1.5" width="56" x="14" y="14"></rect>
+<rect fill="none" height="52" stroke-width="1.5" width="56" x="72" y="14"></rect>
+<line stroke-width="1.5" x1="82" x2="118" y1="40" y2="40"></line>
+<polyline points="92,35 82,40 92,45" stroke-width="1.5"></polyline>
+<rect fill="none" height="52" stroke-width="1.5" width="56" x="130" y="14"></rect>
+<line stroke-width="1.5" x1="140" x2="176" y1="40" y2="40"></line>
+<polyline points="150,35 140,40 150,45" stroke-width="1.5"></polyline>
+</svg>
+</div>
+<h4 class="text-sm font-semibold text-slate-900">Tip E (3 Raylı / 3 Kanat)</h4>
+<p class="text-xs text-slate-500 mt-1">%66 net geçiş açıklığı sağlayan teleskopik 3 raylı çözüm.</p>
+</div>
+<span class="text-[11px] text-slate-400 mt-4 pt-3 border-t border-slate-100 block">3 Raylı Kasa (184 mm)</span>
+</div>
+<!-- Typology 4 -->
+<div class="p-6 rounded-xl bg-white border border-slate-200/80 shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-full h-28 rounded-lg bg-slate-50 border border-slate-100 flex items-center justify-center p-3 mb-4">
+<svg class="w-full h-16 text-slate-800" fill="none" stroke="currentColor" viewBox="0 0 200 80">
+<path d="M 20 70 L 20 20 L 100 20" stroke-width="1.5"></path>
+<path d="M 100 20 L 180 20 L 180 70" stroke-dasharray="3 3" stroke-width="1.5"></path>
+<circle cx="100" cy="20" fill="currentColor" r="3.5"></circle>
+<line stroke-width="1.5" x1="85" x2="55" y1="20" y2="20"></line>
+<polyline points="65,15 55,20 65,25" stroke-width="1.5"></polyline>
+</svg>
+</div>
+<h4 class="text-sm font-semibold text-slate-900">90° Kolonsuz Köşe Birleşim</h4>
+<p class="text-xs text-slate-500 mt-1">Köşede dikey profil olmadan tamamen açılan kesintisiz teras.</p>
+</div>
+<span class="text-[11px] text-slate-400 mt-4 pt-3 border-t border-slate-100 block">Özel Köşe Profili</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: İndirilebilir Dokümanlar & CAD/BIM Kütüphanesi -->
+<section class="w-full py-20 px-6 lg:px-8 bg-white border-b border-slate-200" id="dokumanlar">
+<div class="max-w-7xl mx-auto flex flex-col gap-8">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+<div>
+<div class="inline-flex items-center gap-2 mb-2">
+<span class="w-2 h-2 rounded-full bg-slate-900"></span>
+<span class="text-xs uppercase tracking-widest text-slate-600 font-semibold">MİMARLAR &amp; MÜHENDİSLER İÇİN</span>
+</div>
+<h2 class="text-2xl sm:text-3xl font-normal text-slate-900 tracking-tight">Teknik Dokümantasyon &amp; CAD Kütüphanesi</h2>
+</div>
+<span class="text-xs text-slate-500">Versiyon 2025.1</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Download 1 -->
+<a class="p-6 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200/80 transition-all flex flex-col justify-between group" href="#">
+<div class="flex items-start justify-between">
+<span class="material-symbols-outlined text-slate-700 text-[28px] group-hover:text-slate-900">menu_book</span>
+<span class="material-symbols-outlined text-slate-400 text-[20px] group-hover:translate-y-0.5 transition-transform">download</span>
+</div>
+<div class="mt-8">
+<h4 class="text-sm font-semibold text-slate-900">SAT 120 Sistem Kataloğu</h4>
+<p class="text-xs text-slate-500 mt-1">Detay çizimleri ve montaj rehberi.</p>
+<span class="text-[11px] text-slate-400 block mt-3 font-mono">PDF • 14.8 MB</span>
+</div>
+</a>
+<!-- Download 2 -->
+<a class="p-6 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200/80 transition-all flex flex-col justify-between group" href="#">
+<div class="flex items-start justify-between">
+<span class="material-symbols-outlined text-slate-700 text-[28px] group-hover:text-slate-900">architecture</span>
+<span class="material-symbols-outlined text-slate-400 text-[20px] group-hover:translate-y-0.5 transition-transform">download</span>
+</div>
+<div class="mt-8">
+<h4 class="text-sm font-semibold text-slate-900">2D CAD Kesit Paftaları</h4>
+<p class="text-xs text-slate-500 mt-1">Kasa, kanat ve hemzemin zemin detayları.</p>
+<span class="text-[11px] text-slate-400 block mt-3 font-mono">DWG / DXF • 28.4 MB</span>
+</div>
+</a>
+<!-- Download 3 -->
+<a class="p-6 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200/80 transition-all flex flex-col justify-between group" href="#">
+<div class="flex items-start justify-between">
+<span class="material-symbols-outlined text-slate-700 text-[28px] group-hover:text-slate-900">view_in_ar</span>
+<span class="material-symbols-outlined text-slate-400 text-[20px] group-hover:translate-y-0.5 transition-transform">download</span>
+</div>
+<div class="mt-8">
+<h4 class="text-sm font-semibold text-slate-900">BIM Revit Modelleri</h4>
+<p class="text-xs text-slate-500 mt-1">Parametrik Revit aileleri (LOD 350).</p>
+<span class="text-[11px] text-slate-400 block mt-3 font-mono">RFA / IFC • 45.1 MB</span>
+</div>
+</a>
+<!-- Download 4 -->
+<a class="p-6 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200/80 transition-all flex flex-col justify-between group" href="#">
+<div class="flex items-start justify-between">
+<span class="material-symbols-outlined text-slate-700 text-[28px] group-hover:text-slate-900">description</span>
+<span class="material-symbols-outlined text-slate-400 text-[20px] group-hover:translate-y-0.5 transition-transform">download</span>
+</div>
+<div class="mt-8">
+<h4 class="text-sm font-semibold text-slate-900">Teknik Şartname Metni</h4>
+<p class="text-xs text-slate-500 mt-1">Mimari proje ve ihale şartname taslağı.</p>
+<span class="text-[11px] text-slate-400 block mt-3 font-mono">DOCX • 2.2 MB</span>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- SECTION 5: Teklif & Statik Analiz Formu (Clean minimal theme matching SCREEN_12) -->
+<section class="w-full py-20 px-6 lg:px-8 bg-slate-50" id="teklif">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Left: Information & Contacts -->
+<div class="lg:col-span-5 flex flex-col gap-8">
+<div>
+<div class="inline-flex items-center gap-2 mb-2">
+<span class="w-2 h-2 rounded-full bg-slate-900"></span>
+<span class="text-xs uppercase tracking-widest text-slate-600 font-semibold">MİMARİ DANIŞMANLIK</span>
+</div>
+<h2 class="text-2xl sm:text-3xl font-normal text-slate-900 tracking-tight">
+                Projeniz İçin Teklif Alın
+              </h2>
+<p class="text-slate-600 text-sm md:text-base mt-3 leading-relaxed">
+                Açıklık ölçülerinizi, rüzgar basıncı beklentilerinizi veya cam kombinasyonunuzu iletin; teknik ofisimiz 24 saat içinde kesit önerisi ve maliyet çalışması sunsun.
+              </p>
+</div>
+<div class="space-y-3 pt-4 border-t border-slate-200 text-sm text-slate-600">
+<div class="flex justify-between items-center py-1">
+<span>Proje Danışma Hattı</span>
+<span class="font-medium text-slate-900">+90 (212) 800 00 00</span>
+</div>
+<div class="flex justify-between items-center py-1">
+<span>Mühendislik Departmanı</span>
+<span class="font-medium text-slate-900">proje@amanos.com.tr</span>
+</div>
+<div class="flex justify-between items-center py-1">
+<span>Teklif Geri Dönüş</span>
+<span class="font-medium text-slate-900">24 Saat İçinde</span>
+</div>
+</div>
+<div class="p-6 rounded-xl bg-white border border-slate-200 text-xs text-slate-600 leading-relaxed shadow-sm">
+<span class="font-semibold text-slate-900 uppercase tracking-wider block mb-1">Showroom &amp; Uygulama Numuneleri</span>
+              İstanbul Levent ve Bodrum showroomlarımızda SAT 120 ve Artos serisinin 1:1 ölçekli çalışan numunelerini yerinde inceleyebilirsiniz.
+            </div>
+</div>
+<!-- Right: Clean Form -->
+<div class="lg:col-span-7 bg-white p-8 sm:p-10 rounded-2xl border border-slate-200 shadow-sm">
+<form class="space-y-6" onsubmit="event.preventDefault(); document.getElementById('formSuccess').classList.remove('hidden'); this.reset();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="flex flex-col gap-1.5">
+<label class="text-xs uppercase tracking-wider font-medium text-slate-600">Ad Soyad / Yetkili *</label>
+<input class="h-11 px-3.5 bg-slate-50 border border-slate-200 rounded-md focus:border-slate-900 focus:bg-white focus:outline-none text-sm text-slate-900 transition-colors" placeholder="Mimar Ahmet Yılmaz" required="" type="text">
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="text-xs uppercase tracking-wider font-medium text-slate-600">E-Posta Adresi *</label>
+<input class="h-11 px-3.5 bg-slate-50 border border-slate-200 rounded-md focus:border-slate-900 focus:bg-white focus:outline-none text-sm text-slate-900 transition-colors" placeholder="ornek@mimarlik.com" required="" type="email">
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="flex flex-col gap-1.5">
+<label class="text-xs uppercase tracking-wider font-medium text-slate-600">Telefon Numarası *</label>
+<input class="h-11 px-3.5 bg-slate-50 border border-slate-200 rounded-md focus:border-slate-900 focus:bg-white focus:outline-none text-sm text-slate-900 transition-colors" placeholder="+90 5xx xxx xx xx" required="" type="tel">
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="text-xs uppercase tracking-wider font-medium text-slate-600">Açılım Tipolojisi</label>
+<select class="h-11 px-3.5 bg-slate-50 border border-slate-200 rounded-md focus:border-slate-900 focus:bg-white focus:outline-none text-sm text-slate-900 transition-colors">
+<option>SAT 120 (Tip A - 1 Sabit + 1 Hareketli)</option>
+<option>SAT 120 (Tip D - 2 Hareketli Kanat)</option>
+<option>SAT 120 (Tip E - 3 Raylı / 3 Kanatlı)</option>
+<option>SAT 120 (90° Kolonsuz Köşe Birleşim)</option>
+<option>Mühendislik Önerisi İstiyorum</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="flex flex-col gap-1.5">
+<label class="text-xs uppercase tracking-wider font-medium text-slate-600">Proje Türü / Lokasyon</label>
+<input class="h-11 px-3.5 bg-slate-50 border border-slate-200 rounded-md focus:border-slate-900 focus:bg-white focus:outline-none text-sm text-slate-900 transition-colors" placeholder="Örn: Müstakil Villa / Bodrum" type="text">
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="text-xs uppercase tracking-wider font-medium text-slate-600">Tahmini Açıklık / Ölçüler</label>
+<input class="h-11 px-3.5 bg-slate-50 border border-slate-200 rounded-md focus:border-slate-900 focus:bg-white focus:outline-none text-sm text-slate-900 transition-colors" placeholder="Örn: 6000 x 3000 mm" type="text">
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="text-xs uppercase tracking-wider font-medium text-slate-600">Proje Notları</label>
+<textarea class="p-3.5 bg-slate-50 border border-slate-200 rounded-md focus:border-slate-900 focus:bg-white focus:outline-none text-sm text-slate-900 transition-colors resize-none" placeholder="Rüzgar yükü hesabı, akustik cam gereksinimi veya eşik detaylarına dair özel notlar..." rows="3"></textarea>
+</div>
+<div class="flex items-center gap-2 pt-1 text-xs text-slate-500">
+<input class="rounded border-slate-300 text-slate-900 focus:ring-0 cursor-pointer" id="kvkk" required="" type="checkbox">
+<label class="cursor-pointer" for="kvkk">Kişisel verilerimin teknik teklif hazırlanması kapsamında işlenmesini onaylıyorum.</label>
+</div>
+<button class="w-full h-12 bg-slate-900 hover:bg-slate-800 text-white font-medium text-xs uppercase tracking-wider rounded-md transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer" type="submit">
+<span>Teklif ve Statik Rapor Talebini Gönder</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<div class="hidden p-4 rounded-md bg-emerald-50 text-emerald-800 text-xs border border-emerald-200" id="formSuccess">
+                Talebiniz teknik ofisimize başarıyla iletildi. En kısa sürede sizinle iletişime geçilecektir.
+              </div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER: Identical Comprehensive Amanos Footer Matching SCREEN_30 & SCREEN_12 -->
+<footer class="w-full bg-[#f8fafc] border-t border-slate-200 text-slate-600 font-sans">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 pt-16 pb-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-12 border-b border-slate-200">
+      <!-- Column 1: Brand & Certification -->
+      <div class="lg:col-span-4 flex flex-col justify-between">
+        <div>
+          <img alt="AMANOS" class="h-6 w-auto object-contain mb-4" src="https://lh3.googleusercontent.com/aida/ALJJyrD_YsTm5IErix1KRuTLoNmx1ibO9KtM4dH_yJENLKrbaK8SJwbuGjd_uj7BoUQjCGpJym4RyU9r7v4S0mQSIs3V1BbJ8zmTwRPOzNBDgJXCwzAs3fJEd0HqzE5CzsQ14EAdtr6cZO9EYaihPK1U2Hn0MFx8_Uu8-dRJqDU-20i-kCXdCTVfM7U4AZ44clPLs0AkNjveirCM6ECDZBt6fKBKYiKlD0PItqj9Hc4_hUQ9Cw">
+          <p class="text-xs text-slate-500 leading-relaxed max-w-sm mb-4">
+            Modern mimarinin sınırlarını zorlayan yüksek performanslı alüminyum giydirme cephe, sürme kapı, pencere ve biyoklimatik pergola mimari sistem çözümleri.
+          </p>
+          <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-6">
+            ISO 9001 · QUALICOAT · CE SERTİFİKALI
+          </div>
+        </div>
+        <div class="flex items-center gap-3 text-slate-400">
+          <a href="#" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 hover:text-slate-900 transition-colors flex items-center justify-center text-xs font-semibold">IN</a>
+          <a href="#" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 hover:text-slate-900 transition-colors flex items-center justify-center text-xs font-semibold">IG</a>
+          <a href="#" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 hover:text-slate-900 transition-colors flex items-center justify-center text-xs font-semibold">YT</a>
+        </div>
+      </div>
+      <!-- Column 2: MİMARİ SİSTEMLER -->
+      <div class="lg:col-span-3">
+        <span class="text-xs font-semibold uppercase tracking-wider text-slate-900 mb-4 block">MİMARİ SİSTEMLER</span>
+        <ul class="space-y-2.5 text-xs text-slate-500">
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Artos Serisi (Kaldır-Sür &amp; Sürme)</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Nepal Serisi (Katlanır Sistemler)</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Bromo Serisi (Giydirme Cephe)</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Hekla Serisi (Kapı &amp; Pencere)</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">İda Serisi (Pivot &amp; Sürme)</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Logan Serisi (Giyotin &amp; Düşey)</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Ural Serisi (Işıklık &amp; Kış Bahçesi)</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Toros Serisi (Özel Mimari Kesitler)</a></li>
+        </ul>
+      </div>
+      <!-- Column 3: OUTDOOR & KURUMSAL -->
+      <div class="lg:col-span-2">
+        <span class="text-xs font-semibold uppercase tracking-wider text-slate-900 mb-4 block">OUTDOOR &amp; KURUMSAL</span>
+        <ul class="space-y-2.5 text-xs text-slate-500">
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Biyoklimatik Pergola</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Giyotin Cam Çözümleri</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Hakkımızda</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Global Projeler</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Sürdürülebilirlik &amp; Sertifikalar</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">Kariyer</a></li>
+          <li><a class="hover:text-slate-900 transition-colors" href="#">İletişim</a></li>
+        </ul>
+      </div>
+      <!-- Column 4: İLETİŞİM & LOKASYON -->
+      <div class="lg:col-span-3 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-slate-900 mb-4 block">İLETİŞİM &amp; LOKASYON</span>
+          <div class="space-y-3 text-xs text-slate-500">
+            <div>
+              <span class="font-medium text-slate-800 block text-[11px] uppercase tracking-wide">İSTANBUL MERKEZ OFİS</span>
+              <p class="mt-0.5 leading-relaxed">Barbaros Bulvarı No: 142 Beşiktaş / İstanbul</p>
+              <p class="mt-0.5 text-slate-700 font-medium">+90 (212) 800 00 00</p>
+            </div>
+            <div class="pt-2 border-t border-slate-200/80">
+              <span class="font-medium text-slate-800 block text-[11px] uppercase tracking-wide">FABRİKA &amp; ÜRETİM</span>
+              <p class="mt-0.5 leading-relaxed">Çerkezköy Organize Sanayi Bölgesi Tekirdağ</p>
+              <a class="mt-0.5 text-slate-700 font-medium hover:text-slate-900 block" href="mailto:info@amanos.com.tr">info@amanos.com.tr</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Bottom Bar -->
+    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>© 2025 Amanos Alüminyum A.Ş. Tüm hakları saklıdır.</p>
+      <div class="flex items-center gap-6">
+        <a class="hover:text-slate-900 transition-colors" href="#">Gizlilik Politikası</a>
+        <a class="hover:text-slate-900 transition-colors" href="#">KVKK Aydınlatma Metni</a>
+        <a class="hover:text-slate-900 transition-colors" href="#">Yasal Uyarı</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+</body></html>

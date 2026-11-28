@@ -1,0 +1,6 @@
+{
+  "name": "Amanos Alüminyum | Mimari Alüminyum Sistemleri",
+  "description": "Modern mimarinin sınırlarını zorlayan yüksek performanslı alüminyum giydirme cephe, sürme kapı, pencere, kış bahçesi ve bioklimatik pergola sistemleri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

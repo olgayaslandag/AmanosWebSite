@@ -79,27 +79,31 @@ export function Header() {
     };
   }, [mobileOpen]);
 
+  // Home always gets the solid white header; other hero pages stay transparent
+  // until scroll, so they still opt into the dark chrome.
   const isTransparentHero =
-    pathname === '/' ||
-    pathname.startsWith('/sistemler') ||
-    pathname.startsWith('/cozumler') ||
-    pathname === '/referanslar';
+    pathname !== '/' &&
+    (pathname.startsWith('/sistemler') ||
+      pathname.startsWith('/cozumler') ||
+      pathname === '/referanslar');
+
+  const isSolid = scrolled || !isTransparentHero;
+  // Dark chrome (white text, light logo) only over transparent-hero pages.
+  const tone: 'light' | 'dark' = isSolid ? 'dark' : 'light';
 
   return (
     <>
     <header
       className={cn(
         'fixed top-0 left-0 w-full z-40 transition-colors duration-200',
-        scrolled || !isTransparentHero
-          ? 'bg-[#121416]/90 backdrop-blur-md border-b border-white/10'
-          : 'bg-transparent'
+        isSolid ? 'bg-white border-b border-slate-200 shadow-sm' : 'bg-transparent'
       )}
       onMouseLeave={() => setOpenDropdown(null)}
     >
       <div className="h-20 w-full max-w-[1440px] mx-auto px-6 lg:px-10 flex items-center justify-between gap-8">
         {/* Zone 1: Brand Wordmark / Logo */}
         <Link href="/" className="inline-flex items-center whitespace-nowrap shrink-0">
-          <AmanosLogo tone="light" />
+          <AmanosLogo tone={tone} />
         </Link>
 
         {/* Zone 2: 5 Single-Line Navigation Links */}
@@ -114,8 +118,12 @@ export function Header() {
               className={cn(
                 'inline-flex items-center gap-1.5 text-[15px] pb-1 transition-colors whitespace-nowrap shrink-0',
                 pathname.startsWith('/sistemler')
-                  ? 'text-white font-medium border-b-2 border-white'
-                  : 'text-slate-300 hover:text-white'
+                  ? tone === 'light'
+                    ? 'text-white font-medium border-b-2 border-white'
+                    : 'text-slate-900 font-medium border-b-2 border-slate-900'
+                  : tone === 'light'
+                    ? 'text-slate-300 hover:text-white'
+                    : 'text-slate-600 hover:text-slate-900'
               )}
             >
               <span>Sistemler</span>
@@ -313,8 +321,12 @@ export function Header() {
               className={cn(
                 'inline-flex items-center gap-1 text-[15px] transition-colors pb-1 whitespace-nowrap shrink-0',
                 pathname.startsWith('/cozumler')
-                  ? 'text-white font-medium border-b-2 border-white'
-                  : 'text-slate-300 hover:text-white'
+                  ? tone === 'light'
+                    ? 'text-white font-medium border-b-2 border-white'
+                    : 'text-slate-900 font-medium border-b-2 border-slate-900'
+                  : tone === 'light'
+                    ? 'text-slate-300 hover:text-white'
+                    : 'text-slate-600 hover:text-slate-900'
               )}
             >
               <span>Çözümler</span>
@@ -361,8 +373,12 @@ export function Header() {
             className={cn(
               'text-[15px] pb-1 transition-colors whitespace-nowrap shrink-0',
               pathname === '/referanslar'
-                ? 'text-white font-medium border-b-2 border-white'
-                : 'text-slate-300 hover:text-white'
+                ? tone === 'light'
+                  ? 'text-white font-medium border-b-2 border-white'
+                  : 'text-slate-900 font-medium border-b-2 border-slate-900'
+                : tone === 'light'
+                  ? 'text-slate-300 hover:text-white'
+                  : 'text-slate-600 hover:text-slate-900'
             )}
           >
             Referanslar
@@ -378,8 +394,12 @@ export function Header() {
               className={cn(
                 'inline-flex items-center gap-1 text-[15px] pb-1 transition-colors whitespace-nowrap shrink-0',
                 pathname === '/kurumsal'
-                  ? 'text-white font-medium border-b-2 border-white'
-                  : 'text-slate-300 hover:text-white'
+                  ? tone === 'light'
+                    ? 'text-white font-medium border-b-2 border-white'
+                    : 'text-slate-900 font-medium border-b-2 border-slate-900'
+                  : tone === 'light'
+                    ? 'text-slate-300 hover:text-white'
+                    : 'text-slate-600 hover:text-slate-900'
               )}
             >
               <span>Kurumsal</span>
@@ -420,8 +440,12 @@ export function Header() {
             className={cn(
               'text-[15px] pb-1 transition-colors whitespace-nowrap shrink-0',
               pathname === '/iletisim'
-                ? 'text-white font-medium border-b-2 border-white'
-                : 'text-slate-300 hover:text-white'
+                ? tone === 'light'
+                  ? 'text-white font-medium border-b-2 border-white'
+                  : 'text-slate-900 font-medium border-b-2 border-slate-900'
+                : tone === 'light'
+                  ? 'text-slate-300 hover:text-white'
+                  : 'text-slate-600 hover:text-slate-900'
             )}
           >
             İletişim
@@ -433,7 +457,12 @@ export function Header() {
           <button
             type="button"
             onClick={() => openQuoteModal()}
-            className="hidden sm:inline-flex items-center justify-center px-5 py-2 bg-transparent text-white border border-white/70 hover:bg-white hover:text-slate-900 text-xs uppercase tracking-wider font-medium rounded transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            className={cn(
+              'hidden sm:inline-flex items-center justify-center px-5 py-2 text-xs uppercase tracking-wider font-medium rounded transition-colors whitespace-nowrap shrink-0 cursor-pointer',
+              tone === 'light'
+                ? 'bg-transparent text-white border border-white/70 hover:bg-white hover:text-slate-900'
+                : 'bg-slate-900 text-white border border-slate-900 hover:bg-slate-700'
+            )}
           >
             Teklif Al
           </button>
@@ -442,7 +471,12 @@ export function Header() {
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label={mobileOpen ? 'Menüyü Kapat' : 'Menüyü Aç'}
             aria-expanded={mobileOpen}
-            className="lg:hidden p-2 text-white hover:bg-white/10 rounded transition-colors cursor-pointer"
+            className={cn(
+              'lg:hidden p-2 rounded transition-colors cursor-pointer',
+              tone === 'light'
+                ? 'text-white hover:bg-white/10'
+                : 'text-slate-700 hover:bg-slate-100'
+            )}
           >
             {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>

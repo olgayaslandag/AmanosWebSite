@@ -70,8 +70,8 @@ export function HomeView() {
               className="object-cover object-center"
               fallbackTitle={currentSlide.title}
             />
-            <div className="absolute inset-0 bg-black/45" />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-black/55" />
+            <div className="absolute inset-0 bg-black/55" />
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/35 to-black/65" />
           </motion.div>
         </AnimatePresence>
 

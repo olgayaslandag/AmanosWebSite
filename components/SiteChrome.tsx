@@ -50,7 +50,7 @@ export function SiteChromeProvider({ children }: { children: React.ReactNode }) 
       `==================================================================`,
       `Doküman: ${title}`,
       `Format Referansı: ${format}`,
-      `Üretici: Amanos Sistem / Kayra Metal Entegre Ekstrüzyon Tesisleri`,
+      `Üretici: Amanos Sistem Entegre Ekstrüzyon Tesisleri`,
       `Standartlar: TS EN 14351-1 · ift Rosenheim · Qualicoat Seaside · ISO 9001`,
       ``,
       `İletişim & Mühendislik Destek:`,

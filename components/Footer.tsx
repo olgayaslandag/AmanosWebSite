@@ -19,7 +19,7 @@ export function Footer() {
                 <AmanosLogo tone="dark" className="h-8 mb-2" />
               </Link>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Amanos Sistem, Kayra Metal bünyesinde modern mimari alüminyum profil ve inovatif
+                Amanos Sistem, modern mimari alüminyum profil ve inovatif
                 outdoor sistemlerinde dünya standartlarında üretim gerçekleştirmektedir.
               </p>
               <div className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider pt-1">
@@ -89,8 +89,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/kurumsal#kayra-metal" className="hover:text-slate-950 transition-colors block py-0.5">
-                  Kayra Metal Tesisleri
+                <Link href="/kurumsal#sistem-evi" className="hover:text-slate-950 transition-colors block py-0.5">
+                  Entegre Üretim Tesisleri
                 </Link>
               </li>
               <li>
@@ -165,7 +165,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-200 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>
-            © 2025 Amanos Sistem. Tüm hakları saklıdır. Bir Kayra Metal iştirakidir. · Mersis No: 0540039627600001
+            © 2025 Amanos Sistem. Tüm hakları saklıdır. · Mersis No: 0540039627600001
           </p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
             <Link href="/kurumsal" className="hover:text-slate-950 transition-colors">

@@ -3213,7 +3213,7 @@ export const CORPORATE_VALUES = [
     eyebrow: 'BAYİ AĞI & SİNERJİ',
     title: 'Güçlü Ekip & Bayi Ağı',
     description:
-      '2012 yılından bu yana Kayra Metal bünyesinde büyüyen bayi ağımız ve uzman mühendis kadromuzla her ölçekteki projede hızlı ve doğru sonuçlar üretiyoruz.',
+      '2012 yılından bu yana büyüyen bayi ağımız ve uzman mühendis kadromuzla her ölçekteki projede hızlı ve doğru sonuçlar üretiyoruz.',
   },
 ];
 
@@ -3222,7 +3222,7 @@ export const YOUTUBE_VIDEOS = [
     id: 'fabrika-turu',
     category: 'Üretim & Ar-Ge',
     duration: '04:28',
-    title: 'Kayra Metal & Amanos Sistem Entegre Alüminyum Üretim Tesisi',
+    title: 'Amanos Sistem Entegre Alüminyum Üretim Tesisi',
     description:
       'Ekstrüzyon hatlarımızda ham maddeden mimari alüminyum ve outdoor sistemlere uzanan üretim serüveni.',
     thumbnailUrl: '/images/arch-16.jpg',

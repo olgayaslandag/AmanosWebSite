@@ -243,7 +243,7 @@ export function IletisimView() {
                       Entegre Ekstrüzyon &amp; Boya Tesisleri
                     </span>
                     <h3 className="text-2xl lg:text-3xl text-slate-900 font-medium mt-0.5">
-                      Kırklareli Fabrika (Kayra Metal)
+                      Kırklareli Fabrika
                     </h3>
                   </div>
                   <span className="text-[11px] text-slate-700 font-semibold tracking-wider uppercase">

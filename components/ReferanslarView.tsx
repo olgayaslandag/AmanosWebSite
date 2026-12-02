@@ -260,7 +260,7 @@ export function ReferanslarView() {
               5 Kıtada 68 Farklı Ülkede Yükselen Güvenilir Çözümler
             </h2>
             <p className="text-sm lg:text-base text-slate-600 leading-relaxed">
-              Kayra Metal bünyesindeki üretim altyapısıyla Amanos Sistem; bugüne kadar 5 kıtada 68
+              Güçlü üretim altyapısıyla Amanos Sistem; bugüne kadar 5 kıtada 68
               farklı ülkede 8.950 müşterimize toplamda 23 bin tonun üzerinde ürün ulaştırmış olup
               etkin lojistik ve sahada süpervizörlük desteği sunmaktadır.
             </p>

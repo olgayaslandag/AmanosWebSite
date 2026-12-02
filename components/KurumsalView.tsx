@@ -49,7 +49,7 @@ export function KurumsalView() {
           </h1>
 
           <p className="text-base lg:text-lg text-slate-300 max-w-4xl leading-relaxed mb-10">
-            Amanos Sistem, Kayra Metal bünyesindeki entegre ekstrüzyon tesisleri ve yüksek
+            Amanos Sistem, entegre ekstrüzyon tesisleri ve yüksek
             teknolojili altyapısıyla mimari alüminyum ve inovatif outdoor çözümlerinde dünya
             standartlarında üretim yapmaktadır.
           </p>
@@ -109,8 +109,8 @@ export function KurumsalView() {
         </div>
       </section>
 
-      {/* 2. "Sistem Evi" Vizyonu & Kayra Metal Entegrasyonu */}
-      <section id="kayra-metal" className="w-full py-16 bg-[#f7f9fb]">
+      {/* 2. "Sistem Evi" Vizyonu & Entegre Üretim */}
+      <section id="sistem-evi" className="w-full py-16 bg-[#f7f9fb]">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Left Column: Editorial Content */}
           <div className="lg:col-span-6 flex flex-col">
@@ -132,10 +132,9 @@ export function KurumsalView() {
               <p>
                 Her projede mimarların, cephe mühendislerinin ve taahhüt gruplarının ihtiyaçlarını
                 derinlemesine anlayarak onlara özel statik mukavemet, ısıl yalıtım ve kesit
-                optimizasyonu üretiyoruz.{' '}
-                <strong className="text-slate-900 font-medium">Kayra Metal</strong>&apos;in çeyrek
-                asrı aşan metalurji deneyimiyle birleşen altyapımız, tasarım aşamasından sahadaki
-                montaj denetimine dek kesintisiz bir mühendislik garantisi sağlar.
+                optimizasyonu üretiyoruz. Çeyrek asrı aşan metalurji deneyimimizle şekillenen
+                altyapımız, tasarım aşamasından sahadaki montaj denetimine dek kesintisiz bir
+                mühendislik garantisi sağlar.
               </p>
             </div>
 
@@ -182,7 +181,7 @@ export function KurumsalView() {
               <ArchImage
                 src="/images/arch-17.jpg"
                 alt="Modern heavy industry aluminium extrusion plant"
-                fallbackTitle="Kayra Metal Entegre Üretim Tesisleri"
+                fallbackTitle="Entegre Üretim Tesisleri"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#131b2e]/90 via-[#131b2e]/30 to-transparent flex flex-col justify-end p-6 text-white">
@@ -192,7 +191,7 @@ export function KurumsalView() {
                     Entegre Ekstrüzyon Kampüsü
                   </span>
                 </div>
-                <h3 className="text-xl font-medium">Kayra Metal Entegre Üretim Tesisleri</h3>
+                <h3 className="text-xl font-medium">Entegre Üretim Tesisleri</h3>
                 <p className="text-xs text-slate-200 mt-1 tabular-nums">
                   Yıllık 25.000 ton alüminyum profil işleme kapasitesi ve mikron düzeyinde robotik
                   tolerans.
@@ -291,7 +290,7 @@ export function KurumsalView() {
               Hammadde Ekstrüzyonundan Şantiye Montajına Entegre Akış
             </h2>
             <p className="text-base lg:text-lg text-slate-600 max-w-3xl mt-2">
-              Amanos System ve Kayra Metal tesislerinde her profil parçası, billet dökümünden nihai
+              Amanos tesislerinde her profil parçası, billet dökümünden nihai
               montaj aşamasına kadar sıkı kalite kontrol çemberinden geçer.
             </p>
           </div>

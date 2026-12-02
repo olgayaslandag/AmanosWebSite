@@ -137,12 +137,12 @@ export function Header() {
 
             {openDropdown === 'sistemler' && (
               <div className="absolute -left-16 top-full pt-3 w-[840px] z-50">
-                <div className="bg-[#121414]/95 backdrop-blur-xl border border-white/10 shadow-2xl rounded-xl p-6 text-white">
+                <div className="bg-white backdrop-blur-xl border border-slate-200 shadow-2xl rounded-xl p-6">
                   <div className="grid grid-cols-12 gap-6">
                     {/* Left Column: Main Groups */}
-                    <div className="col-span-5 border-r border-slate-200/20 pr-4 flex flex-col justify-between">
+                    <div className="col-span-5 border-r border-slate-200 pr-4 flex flex-col justify-between">
                       <div className="space-y-3">
-                        <div className="text-[11px] uppercase tracking-widest text-slate-400 font-semibold px-2 mb-2">
+                        <div className="text-[11px] uppercase tracking-widest text-slate-500 font-semibold px-2 mb-2">
                           ÇÖZÜM GRUPLARI
                         </div>
                         <Link
@@ -152,15 +152,15 @@ export function Header() {
                           className={cn(
                             'w-full text-left p-3.5 rounded-lg border transition-all duration-200 flex items-center justify-between cursor-pointer',
                             activeMegaTab === 'mimari'
-                              ? 'border-white/20 bg-white/10 text-white'
-                              : 'border-transparent hover:border-white/10 hover:bg-white/5 text-slate-400 hover:text-white'
+                              ? 'border-slate-300 bg-slate-100 text-slate-900'
+                              : 'border-transparent hover:border-slate-200 hover:bg-slate-50 text-slate-500 hover:text-slate-900'
                           )}
                         >
                           <div className="min-w-0 flex-1 pr-2">
                             <span className="text-[13px] font-semibold tracking-wide block">
                               MİMARİ SİSTEMLER
                             </span>
-                            <span className="text-[11px] text-slate-400 block mt-1 leading-snug whitespace-normal">
+                            <span className="text-[11px] text-slate-500 block mt-1 leading-snug whitespace-normal">
                               Yüksek performanslı alüminyum profil sistemleri
                             </span>
                           </div>
@@ -174,15 +174,15 @@ export function Header() {
                           className={cn(
                             'w-full text-left p-3.5 rounded-lg border transition-all duration-200 flex items-center justify-between cursor-pointer',
                             activeMegaTab === 'outdoor'
-                              ? 'border-white/20 bg-white/10 text-white'
-                              : 'border-transparent hover:border-white/10 hover:bg-white/5 text-slate-400 hover:text-white'
+                              ? 'border-slate-300 bg-slate-100 text-slate-900'
+                              : 'border-transparent hover:border-slate-200 hover:bg-slate-50 text-slate-500 hover:text-slate-900'
                           )}
                         >
                           <div className="min-w-0 flex-1 pr-2">
                             <span className="text-[13px] font-semibold tracking-wide block">
                               OUTDOOR SİSTEMLER
                             </span>
-                            <span className="text-[11px] text-slate-400 block mt-1 leading-snug whitespace-normal">
+                            <span className="text-[11px] text-slate-500 block mt-1 leading-snug whitespace-normal">
                               Dış mekan, pergola ve bioklimatik yaşam alanları
                             </span>
                           </div>
@@ -190,11 +190,11 @@ export function Header() {
                         </Link>
                       </div>
 
-                      <div className="pt-4 border-t border-slate-200/20 mt-4">
+                      <div className="pt-4 border-t border-slate-200 mt-4">
                         <button
                           type="button"
                           onClick={() => triggerDownload('Amanos Genel Sistem Kataloğu', 'PDF · 24 MB')}
-                          className="w-full flex items-center gap-2 px-3 py-2.5 rounded-lg bg-slate-900/80 hover:bg-slate-800 border border-white/10 text-xs text-slate-200 hover:text-white transition-all cursor-pointer"
+                          className="w-full flex items-center gap-2 px-3 py-2.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-900 text-xs text-white transition-all cursor-pointer"
                         >
                           <Download className="w-4 h-4 text-slate-300" />
                           <span className="font-medium">Katalog İndir (PDF)</span>
@@ -203,7 +203,7 @@ export function Header() {
                           <Link
                             href="/iletisim"
                             onClick={() => setOpenDropdown(null)}
-                            className="text-[11px] text-slate-400 hover:text-white transition-colors flex items-center gap-1 font-medium"
+                            className="text-[11px] text-slate-500 hover:text-slate-900 transition-colors flex items-center gap-1 font-medium"
                           >
                             <span>Mimari Destek & Şartnameler</span>
                             <ChevronRight className="w-3 h-3" />
@@ -216,11 +216,11 @@ export function Header() {
                     <div className="col-span-7 flex flex-col justify-between pl-2">
                       {activeMegaTab === 'mimari' ? (
                         <div className="flex flex-col h-full">
-                          <div className="flex items-center justify-between pb-3 mb-2 border-b border-slate-200/20">
-                            <span className="text-[11px] uppercase tracking-widest text-slate-300 font-semibold">
+                          <div className="flex items-center justify-between pb-3 mb-2 border-b border-slate-200">
+                            <span className="text-[11px] uppercase tracking-widest text-slate-500 font-semibold">
                               MİMARİ ÇÖZÜMLER
                             </span>
-                            <span className="text-[11px] text-slate-400">8 Ürün Serisi</span>
+                            <span className="text-[11px] text-slate-500">8 Ürün Serisi</span>
                           </div>
                           <div className="grid grid-cols-2 gap-2">
                             {ARCHITECTURAL_SERIES.map((series) => (
@@ -228,43 +228,43 @@ export function Header() {
                                 key={series.id}
                                 href={series.href}
                                 onClick={() => setOpenDropdown(null)}
-                                className="p-2.5 rounded-lg hover:bg-white/10 border border-transparent hover:border-white/10 transition-all flex flex-col justify-center"
+                                className="p-2.5 rounded-lg hover:bg-slate-50 border border-transparent hover:border-slate-200 transition-all flex flex-col justify-center"
                               >
                                 <div className="flex items-center justify-between gap-2">
-                                  <span className="text-[13px] font-semibold text-white">
+                                  <span className="text-[13px] font-semibold text-slate-900">
                                     {series.name}
                                   </span>
-                                  <span className="text-[10px] uppercase tracking-wider text-slate-300 font-medium">
+                                  <span className="text-[10px] uppercase tracking-wider text-slate-500 font-medium">
                                     {series.shortTag}
                                   </span>
                                 </div>
-                                <p className="text-[11px] text-slate-400 mt-0.5 truncate">
+                                <p className="text-[11px] text-slate-500 mt-0.5 truncate">
                                   {series.summary}
                                 </p>
                               </Link>
                             ))}
                           </div>
-                          <div className="pt-3 mt-3 border-t border-slate-200/20 flex items-center justify-between">
+                          <div className="pt-3 mt-3 border-t border-slate-200 flex items-center justify-between">
                             <Link
                               href="/sistemler?group=mimari"
                               onClick={() => setOpenDropdown(null)}
-                              className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-white hover:text-slate-200 transition-colors font-medium"
+                              className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-slate-900 hover:text-slate-700 transition-colors font-medium"
                             >
                               <span>Tüm Mimari Sistemleri İncele</span>
                               <ArrowRight className="w-3.5 h-3.5" />
                             </Link>
-                            <span className="text-[11px] text-slate-400">
+                            <span className="text-[11px] text-slate-500">
                               Mimari Şartnameler & CAD/BIM
                             </span>
                           </div>
                         </div>
                       ) : (
                         <div className="flex flex-col h-full">
-                          <div className="flex items-center justify-between pb-3 mb-2 border-b border-slate-200/20">
-                            <span className="text-[11px] uppercase tracking-widest text-slate-300 font-semibold">
+                          <div className="flex items-center justify-between pb-3 mb-2 border-b border-slate-200">
+                            <span className="text-[11px] uppercase tracking-widest text-slate-500 font-semibold">
                               OUTDOOR ÇÖZÜMLERİ
                             </span>
-                            <span className="text-[11px] text-slate-400">6 Ürün Grubu</span>
+                            <span className="text-[11px] text-slate-500">6 Ürün Grubu</span>
                           </div>
                           <div className="grid grid-cols-2 gap-2">
                             {OUTDOOR_SYSTEMS.map((sys) => (
@@ -272,32 +272,32 @@ export function Header() {
                                 key={sys.id}
                                 href={sys.href}
                                 onClick={() => setOpenDropdown(null)}
-                                className="p-2.5 rounded-lg hover:bg-white/10 border border-transparent hover:border-white/10 transition-all flex flex-col justify-center"
+                                className="p-2.5 rounded-lg hover:bg-slate-50 border border-transparent hover:border-slate-200 transition-all flex flex-col justify-center"
                               >
                                 <div className="flex items-center justify-between gap-2">
-                                  <span className="text-[13px] font-semibold text-white">
+                                  <span className="text-[13px] font-semibold text-slate-900">
                                     {sys.name}
                                   </span>
-                                  <span className="text-[10px] uppercase tracking-wider text-slate-300 font-medium">
+                                  <span className="text-[10px] uppercase tracking-wider text-slate-500 font-medium">
                                     {sys.shortTag}
                                   </span>
                                 </div>
-                                <p className="text-[11px] text-slate-400 mt-0.5 truncate">
+                                <p className="text-[11px] text-slate-500 mt-0.5 truncate">
                                   {sys.summary}
                                 </p>
                               </Link>
                             ))}
                           </div>
-                          <div className="pt-3 mt-3 border-t border-slate-200/20 flex items-center justify-between">
+                          <div className="pt-3 mt-3 border-t border-slate-200 flex items-center justify-between">
                             <Link
                               href="/sistemler?group=outdoor"
                               onClick={() => setOpenDropdown(null)}
-                              className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-white hover:text-slate-200 transition-colors font-medium"
+                              className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-slate-900 hover:text-slate-700 transition-colors font-medium"
                             >
                               <span>Tüm Outdoor Sistemleri İncele</span>
                               <ArrowRight className="w-3.5 h-3.5" />
                             </Link>
-                            <span className="text-[11px] text-slate-400">
+                            <span className="text-[11px] text-slate-500">
                               Motorlu & Akıllı Otomasyon
                             </span>
                           </div>
@@ -340,7 +340,7 @@ export function Header() {
 
             {openDropdown === 'cozumler' && (
               <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 w-72 z-50">
-                <div className="bg-[#121414]/95 backdrop-blur-xl border border-white/10 shadow-2xl rounded-xl p-2 text-white flex flex-col gap-1">
+                <div className="bg-white backdrop-blur-xl border border-slate-200 shadow-2xl rounded-xl p-2 flex flex-col gap-1">
                   {[
                     { label: 'ARTOS SÜRME SİSTEMLER', href: '/cozumler/artos-surme' },
                     { label: 'LOGAN DÜŞEY SÜRME', href: '/cozumler/logan-dusey-surme' },
@@ -357,10 +357,10 @@ export function Header() {
                       key={item.label}
                       href={item.href}
                       onClick={() => setOpenDropdown(null)}
-                      className="px-3 py-2 rounded-lg text-[12px] tracking-wide text-slate-300 hover:text-white hover:bg-white/10 transition-colors flex items-center justify-between"
+                      className="px-3 py-2 rounded-lg text-[12px] tracking-wide text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors flex items-center justify-between"
                     >
                       <span>{item.label}</span>
-                      <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
+                      <ChevronRight className="w-3.5 h-3.5 text-slate-400/80" />
                     </Link>
                   ))}
                 </div>
@@ -413,10 +413,10 @@ export function Header() {
 
             {openDropdown === 'kurumsal' && (
               <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 w-64 z-50">
-                <div className="bg-[#121414]/95 backdrop-blur-xl border border-white/10 shadow-2xl rounded-xl p-2 text-white flex flex-col gap-1">
+                <div className="bg-white backdrop-blur-xl border border-slate-200 shadow-2xl rounded-xl p-2 flex flex-col gap-1">
                   {[
                     { label: 'AMANOS SİSTEM', href: '/kurumsal' },
-                    { label: 'KAYRA METAL TESİSLERİ', href: '/kurumsal#kayra-metal' },
+                    { label: 'ENTEGRE ÜRETİM TESİSLERİ', href: '/kurumsal#sistem-evi' },
                     { label: 'DEĞERLERİMİZ', href: '/kurumsal#degerlerimiz' },
                     { label: 'ÜRETİM METODOLOJİSİ', href: '/kurumsal#uretim' },
                     { label: 'KÜRESEL PROJELER', href: '/referanslar' },
@@ -424,10 +424,10 @@ export function Header() {
                     <Link
                       key={item.label}
                       href={item.href}
-                      className="px-3 py-2 rounded-lg text-[12px] tracking-wide text-slate-300 hover:text-white hover:bg-white/10 transition-colors flex items-center justify-between"
+                      className="px-3 py-2 rounded-lg text-[12px] tracking-wide text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors flex items-center justify-between"
                     >
                       <span>{item.label}</span>
-                      <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
+                      <ChevronRight className="w-3.5 h-3.5 text-slate-400/80" />
                     </Link>
                   ))}
                 </div>
@@ -669,11 +669,11 @@ export function Header() {
                     </li>
                     <li>
                       <Link
-                        href="/kurumsal#kayra-metal"
+                        href="/kurumsal#sistem-evi"
                         onClick={() => setMobileOpen(false)}
                         className="flex items-center justify-between py-1.5 hover:text-white transition-colors"
                       >
-                        <span>Kayra Metal Tesisleri</span>
+                        <span>Entegre Üretim Tesisleri</span>
                         <ChevronRight className="w-3.5 h-3.5 text-slate-500" />
                       </Link>
                     </li>
@@ -743,7 +743,7 @@ export function Header() {
                     <Phone className="w-3.5 h-3.5 shrink-0" />
                     <span>+90 (0212) 452 00 50</span>
                   </a>
-                  <div className="text-[11px] text-slate-400 pt-0.5 tabular-nums">
+                  <div className="text-[11px] text-slate-500 pt-0.5 tabular-nums">
                     <span className="text-white font-semibold">Mersis No: </span>
                     0540039627600001
                   </div>

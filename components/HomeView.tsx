@@ -25,12 +25,14 @@ import { cn } from '@/lib/utils';
 
 export function HomeView() {
   const [slideIndex, setSlideIndex] = useState(0);
+  const [direction, setDirection] = useState(1);
   const [paused, setPaused] = useState(false);
   const [activeVideo, setActiveVideo] = useState<(typeof YOUTUBE_VIDEOS)[number] | null>(null);
 
   useEffect(() => {
     if (paused) return;
     const timer = setInterval(() => {
+      setDirection(1);
       setSlideIndex((prev) => (prev + 1) % HERO_SLIDES.length);
     }, 6500);
     return () => clearInterval(timer);
@@ -40,9 +42,32 @@ export function HomeView() {
   const featuredMimari = ARCHITECTURAL_SERIES.slice(0, 4);
   const featuredOutdoor = OUTDOOR_SYSTEMS.slice(0, 3);
 
-  const handleNext = () => setSlideIndex((prev) => (prev + 1) % HERO_SLIDES.length);
-  const handlePrev = () =>
+  const slideVariants = {
+    enter: (dir: number) => ({ x: dir > 0 ? '100%' : '-100%' }),
+    center: { x: 0 },
+    exit: (dir: number) => ({ x: dir > 0 ? '-100%' : '100%' }),
+  };
+
+  // Hero copy fades out, then the incoming copy fades in while rising.
+  const contentVariants = {
+    enter: { opacity: 0, y: 24 },
+    center: { opacity: 1, y: 0 },
+    exit: { opacity: 0 },
+  };
+
+  const goToSlide = (index: number) => {
+    setDirection(index > slideIndex ? 1 : -1);
+    setSlideIndex(index);
+  };
+
+  const handleNext = () => {
+    setDirection(1);
+    setSlideIndex((prev) => (prev + 1) % HERO_SLIDES.length);
+  };
+  const handlePrev = () => {
+    setDirection(-1);
     setSlideIndex((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length);
+  };
 
   return (
     <div className="flex flex-col w-full bg-white">
@@ -52,13 +77,15 @@ export function HomeView() {
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
       >
-        <AnimatePresence initial={false}>
+        <AnimatePresence initial={false} custom={direction}>
           <motion.div
             key={currentSlide.id}
-            initial={{ opacity: 0, scale: 1.03 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
+            custom={direction}
+            variants={slideVariants}
+            initial="enter"
+            animate="center"
+            exit="exit"
+            transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             className="absolute inset-0 w-full h-full"
           >
             <ArchImage
@@ -70,29 +97,39 @@ export function HomeView() {
               className="object-cover object-center"
               fallbackTitle={currentSlide.title}
             />
-            <div className="absolute inset-0 bg-black/55" />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/35 to-black/65" />
+            <div className="absolute inset-0 bg-black/30" />
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/15 to-black/40" />
           </motion.div>
         </AnimatePresence>
 
-        <div className="relative z-10 flex flex-col justify-center items-center px-6 text-center w-full max-w-4xl mx-auto pt-16">
-          <span className="text-xs uppercase tracking-[0.2em] text-white/90 font-medium mb-4 border-b border-white/25 pb-2">
-            {currentSlide.eyebrow}
-          </span>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl text-white mb-4 font-semibold tracking-tight leading-tight text-balance">
-            {currentSlide.title}
-          </h1>
-          <p className="text-slate-200 text-sm md:text-base max-w-2xl mb-8 font-normal leading-relaxed">
-            {currentSlide.description}
-          </p>
-          <Link
-            href={currentSlide.ctaHref}
-            className="inline-flex items-center gap-2 px-7 py-3.5 bg-white text-slate-900 text-xs uppercase tracking-wider hover:bg-slate-100 transition-all font-semibold rounded shadow-xl whitespace-nowrap"
+        <AnimatePresence initial={false} mode="wait">
+          <motion.div
+            key={currentSlide.id}
+            variants={contentVariants}
+            initial="enter"
+            animate="center"
+            exit="exit"
+            transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+            className="relative z-10 flex flex-col justify-center items-start px-6 lg:px-10 text-left w-full max-w-[1440px] mx-auto pt-16"
           >
-            <span>{currentSlide.ctaLabel}</span>
-            <ArrowRight className="w-4 h-4" />
-          </Link>
-        </div>
+            <span className="text-xs uppercase tracking-[0.2em] text-white/90 font-medium mb-4 border-b border-white/25 pb-2">
+              {currentSlide.eyebrow}
+            </span>
+            <h1 className="text-4xl sm:text-5xl md:text-6xl text-white mb-4 font-semibold tracking-tight leading-tight text-balance max-w-3xl">
+              {currentSlide.title}
+            </h1>
+            <p className="text-slate-200 text-sm md:text-base max-w-2xl mb-8 font-normal leading-relaxed">
+              {currentSlide.description}
+            </p>
+            <Link
+              href={currentSlide.ctaHref}
+              className="inline-flex items-center gap-2 px-7 py-3.5 bg-white text-slate-900 text-xs uppercase tracking-wider hover:bg-slate-100 transition-all font-semibold rounded shadow-xl whitespace-nowrap"
+            >
+              <span>{currentSlide.ctaLabel}</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </motion.div>
+        </AnimatePresence>
 
         {/* Bottom Controls */}
         <div className="absolute bottom-10 left-0 right-0 z-20 max-w-[1440px] mx-auto px-6 lg:px-10 flex items-center justify-between">
@@ -102,7 +139,7 @@ export function HomeView() {
                 key={s.id}
                 type="button"
                 aria-label={`${s.title} slaytına git`}
-                onClick={() => setSlideIndex(idx)}
+                onClick={() => goToSlide(idx)}
                 className={cn(
                   'h-1.5 rounded-full transition-all duration-300 cursor-pointer',
                   idx === slideIndex ? 'w-8 bg-white' : 'w-3 bg-white/40 hover:bg-white/70'
@@ -237,7 +274,7 @@ export function HomeView() {
               İleri Mühendislik ve 30 Yıllık Alüminyum Uzmanlığı
             </h2>
             <p className="text-slate-600 text-base mb-3 leading-relaxed">
-              Amanos Sistem, Kayra Metal bünyesindeki entegre ekstrüzyon tesisleri ve yüksek
+              Amanos Sistem, entegre ekstrüzyon tesisleri ve yüksek
               teknolojik altyapısıyla mimari alüminyum ve inovatif outdoor çözümlerinde dünya
               standartlarında üretim yapmaktadır.
             </p>
@@ -294,10 +331,10 @@ export function HomeView() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
-                href="/kurumsal#kayra-metal"
+                href="/kurumsal#sistem-evi"
                 className="inline-flex items-center gap-2 px-5 py-3 bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 text-xs uppercase tracking-wider transition-all font-semibold rounded"
               >
-                <span>Kayra Metal Tesisleri</span>
+                <span>Entegre Üretim Tesisleri</span>
               </Link>
             </div>
           </div>
@@ -306,14 +343,14 @@ export function HomeView() {
             <ArchImage
               src="/images/arch-16.jpg"
               alt="Advanced aluminum extrusion manufacturing plant with high precision machinery and robotic arms"
-              fallbackTitle="Kayra Metal Entegre Üretim Kampüsü"
+              fallbackTitle="Entegre Üretim Kampüsü"
               className="absolute inset-0 w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent" />
             <div className="absolute bottom-6 left-6 right-6 p-4 rounded-lg bg-white/95 backdrop-blur-md border border-slate-200 shadow-lg flex items-center justify-between gap-4">
               <div>
                 <div className="text-sm font-semibold text-slate-900">
-                  Kayra Metal Entegre Üretim Kampüsü
+                  Entegre Üretim Kampüsü
                 </div>
                 <div className="text-[11px] text-slate-600 tabular-nums">
                   Yıllık 25.000 ton alüminyum profil işleme kapasitesi
@@ -340,7 +377,7 @@ export function HomeView() {
               </h2>
             </div>
             <p className="text-slate-600 text-sm md:text-base max-w-md font-normal">
-              Kayra Metal entegre tesislerinde en yüksek kalite standartlarında, sıfır toleransla
+              Amanos entegre tesislerinde en yüksek kalite standartlarında, sıfır toleransla
               yürütülen 5 aşamalı uçtan uca üretim disiplini.
             </p>
           </div>
